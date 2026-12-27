@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">PenWrite</string>
+    <string name="brand_tagline">Earbud Pen Handwriting</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_train">Train</string>
+    <string name="nav_write">Write</string>
+    <string name="nav_probe">Probe</string>
+
+    <!-- Status Badges -->
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_scanning">Scanning BLE…</string>
+    <string name="status_mic_live">MIC LIVE</string>
+    <string name="status_mic_warmup">SCO WARMUP</string>
+    <string name="status_mic_silent">SILENT MIC</string>
+    <string name="status_mic_phone_fallback">PHONE MIC</string>
+    <string name="status_mic_off">MIC OFF</string>
+
+    <!-- Common Actions -->
+    <string name="action_setup_checklist">Pre-Flight Setup</string>
+    <string name="action_connect_cmf">Connect CMF Buds 2</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_scan_ble">Scan BLE</string>
+    <string name="action_stop_scan">Stop Scan</string>
+    <string name="action_record_2s">RECORD (2s)</string>
+    <string name="action_write_2s">WRITE (2s)</string>
+    <string name="action_space">Space</string>
+    <string name="action_backspace">Backspace</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_speak">Speak</string>
+    <string name="action_share">Share</string>
+    <string name="action_save">Save</string>
+    <string name="action_backup_json">Backup JSON</string>
+    <string name="action_restore_json">Restore JSON</string>
+    <string name="action_share_logs">Share Logs</string>
+    <string name="action_delete_last">Delete Last</string>
+    <string name="action_clear_label">Clear Label</string>
+    <string name="action_reevaluate">Run LOO-CV</string>
+    <string name="action_grant_permissions">Grant Permissions</string>
+
+    <!-- Hinglish Guidance -->
+    <string name="hint_dobara_likho">Confidence kam hai — dobara likho</string>
+    <string name="hint_record_first">Pehle Train tab me a–e record karo</string>
+    <string name="hint_mic_silent_warning">8s se silence hai — in-ear detection OFF check karo ya Phone Mic use karo</string>
+    <string name="hint_ble_classic_warning">Paired classic MAC se GATT timeout (147) hota hai — SCAN device connect karo</string>
+    <string name="hint_fast_pair_note">ca235943 sirf Fast Pair status/battery hai — touch event count nahi hoga</string>
+    <string name="hint_volume_low">17 kHz tone ke liye media volume 100% rakho</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_brand_logo">PenWrite logo</string>
+    <string name="cd_connection_status">Bluetooth connection status</string>
+    <string name="cd_mic_status">Microphone status indicator</string>
+    <string name="cd_capture_ring">Two-second capture progress ring</string>
+    <string name="cd_rssi_sparkline">Live Bluetooth RSSI signal sparkline</string>
+    <string name="cd_mic_sparkline">Live microphone friction energy sparkline</string>
+    <string name="cd_confusion_matrix">Leave-one-out confusion matrix</string>
+    <string name="cd_close_sheet">Close sheet</string>
+</resources>

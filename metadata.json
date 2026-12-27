@@ -1,0 +1,6 @@
+{
+  "name": "PenWrite",
+  "description": "Offline earbud-in-pen handwriting recognition using acoustic friction, BLE RSSI, vendor touch events, and on-device self-training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
